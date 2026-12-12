@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color: teal;
+    text-align: center;
+}
+
+h2 {
+    color: teal;
+}
+
+.subjudul {
+    text-align: center;
+}
+
+img {
+    border: 2px solid teal;
+}
+
+.galeri {
+    margin: 5px;
+}
+
+#foto {
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 6px;
+    text-align: left;
+}
+
+th {
+    background-color: teal;
+    color: white;
+}
+
+.fakta {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+a {
+    color: teal;
+}
